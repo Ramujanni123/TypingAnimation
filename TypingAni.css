@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.TypingAnimationText h1
+{
+    font-size: 25px;
+    letter-spacing: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 60px;
+    border-right: 4px solid orangered;
+    animation: typing 1.5s steps(17) infinite,
+               blink 0.5s steps(2) infinite;
+}
+
+.TypingAnimationText span
+{
+    color: aqua;
+}
+
+@keyframes blink {
+    from
+    {
+        border-color: transparent;
+    }
+    to{
+        border-color: orangered;
+    }
+}
+@keyframes typing {
+    100%
+    {
+        width: 100%;
+    }
+}
